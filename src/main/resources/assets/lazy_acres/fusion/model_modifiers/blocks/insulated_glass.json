@@ -1,0 +1,10 @@
+{
+  "targets": [
+    "lazy_acres:insulated_glass"
+  ],
+  "default_model_overrides": [
+    {
+      "model": "lazy_acres:block/insulated_glass_connecting"
+    }
+  ]
+}

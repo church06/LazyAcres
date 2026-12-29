@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "G": "minecraft:glass",
+    "C": "minecraft:iron_ingot"
+  },
+  "pattern": ["GGG", "GCG", "GGG"],
+  "result": { "id": "lazy_acres:tempered_glass", "count": 8 }
+}

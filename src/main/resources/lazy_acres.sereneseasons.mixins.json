@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "plugin": "dev.sdesolator.lazyacres.compat.SeasonMixinPlugin",
+  "package": "dev.sdesolator.lazyacres.compat.sereneseasons.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["SeasonalCropGrowthHandlerMixin", "ModFertilityMixin", "BoneMealItemMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

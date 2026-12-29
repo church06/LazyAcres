@@ -1,0 +1,16 @@
+{
+  "loader": "fusion:model",
+  "type": "fusion:connecting",
+  "parent": "lazy_acres:block/double_sided_glass",
+  "connections": [
+    {
+      "type": "is_same_block"
+    }
+  ],
+  "textures": {
+    "all": {
+      "sprite": "lazy_acres:block/insulated_glass_connecting",
+      "force_translucent": true
+    }
+  }
+}

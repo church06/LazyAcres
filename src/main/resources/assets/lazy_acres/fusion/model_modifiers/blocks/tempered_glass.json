@@ -1,0 +1,10 @@
+{
+  "targets": [
+    "lazy_acres:tempered_glass"
+  ],
+  "default_model_overrides": [
+    {
+      "model": "lazy_acres:block/tempered_glass_connecting"
+    }
+  ]
+}

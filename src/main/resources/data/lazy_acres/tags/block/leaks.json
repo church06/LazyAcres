@@ -1,0 +1,17 @@
+{
+  "values": [
+    "#minecraft:leaves",
+    "#minecraft:wool_carpets",
+    "#minecraft:fences",
+    "#minecraft:bars",
+    "minecraft:moss_carpet",
+    "minecraft:pale_moss_carpet",
+    "minecraft:moving_piston",
+    "minecraft:scaffolding",
+    "minecraft:snow",
+    {
+      "id": "#c:fences",
+      "required": false
+    }
+  ]
+}

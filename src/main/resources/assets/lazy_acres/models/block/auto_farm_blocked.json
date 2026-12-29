@@ -1,0 +1,7 @@
+{
+  "parent": "lazy_acres:block/auto_farm_base",
+  "textures": {
+    "front": "lazy_acres:block/auto_farm_front_blocked",
+    "top": "lazy_acres:block/auto_farm_top_blocked"
+  }
+}

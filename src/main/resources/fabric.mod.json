@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "lazy_acres",
+  "version": "1.4.2",
+  "name": "Lazy Acres",
+  "description": "Line up Auto Farms to harvest crops into a shared chest. Build greenhouses with Sun Lamps and three kinds of glass.",
+  "authors": ["SDesolator"],
+  "contact": {
+    "homepage": "https://github.com/church06/LazyAcres",
+    "sources": "https://github.com/church06/LazyAcres",
+    "issues": "https://github.com/church06/LazyAcres/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/lazy_acres/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.sdesolator.lazyacres.autofarm.LazyAcres"
+    ],
+    "client": [
+      "dev.sdesolator.lazyacres.autofarm.LazyAcresClient"
+    ]
+  },
+  "depends": {
+    "java": ">=25",
+    "minecraft": "26.3",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.170.0",
+    "fabric-registry-sync-v0": ">=8.0.10"
+  },
+  "mixins": [
+    "lazy_acres.sereneseasons.mixins.json",
+    "lazy_acres.mixins.json"
+  ],
+  "breaks": {
+    "greenhouse_seasons": "*"
+  },
+  "suggests": {
+    "openpartiesandclaims": ">=0.33.0",
+    "croptopia": "*",
+    "farmersdelight": "*",
+    "fusion": ">=1.3.0",
+    "sereneseasons": "*"
+  }
+}

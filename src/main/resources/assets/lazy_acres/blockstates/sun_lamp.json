@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": { "model": "lazy_acres:block/sun_lamp" },
+    "lit=true": { "model": "lazy_acres:block/sun_lamp_on" }
+  }
+}

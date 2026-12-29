@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": ["minecraft:glass", "minecraft:glass", "minecraft:honeycomb"],
+  "result": { "id": "lazy_acres:insulated_glass", "count": 2 }
+}

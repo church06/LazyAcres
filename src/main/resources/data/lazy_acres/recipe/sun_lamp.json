@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glass",
+    "L": "minecraft:glowstone",
+    "D": "minecraft:daylight_detector",
+    "A": "minecraft:gold_ingot"
+  },
+  "pattern": ["IGI", "LDL", "IAI"],
+  "result": { "id": "lazy_acres:sun_lamp" }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "G": "minecraft:glass",
+    "C": "minecraft:glowstone"
+  },
+  "pattern": ["GGG", "GCG", "GGG"],
+  "result": { "id": "lazy_acres:glow_glass", "count": 8 }
+}

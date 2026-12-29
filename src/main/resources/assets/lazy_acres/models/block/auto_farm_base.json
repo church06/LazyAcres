@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "#front",
+    "south": "#back",
+    "east": "#back",
+    "west": "#back",
+    "up": "#top",
+    "down": "#bottom",
+    "particle": "#back",
+    "back": "lazy_acres:block/auto_farm_back",
+    "bottom": "lazy_acres:block/auto_farm_bottom"
+  }
+}

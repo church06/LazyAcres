@@ -1,0 +1,4 @@
+{
+  "parent": "lazy_acres:block/double_sided_glass",
+  "textures": { "all": { "sprite": "lazy_acres:block/tempered_glass", "force_translucent": true } }
+}

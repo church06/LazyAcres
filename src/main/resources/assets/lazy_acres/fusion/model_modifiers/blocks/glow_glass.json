@@ -1,0 +1,10 @@
+{
+  "targets": [
+    "lazy_acres:glow_glass"
+  ],
+  "default_model_overrides": [
+    {
+      "model": "lazy_acres:block/glow_glass_connecting"
+    }
+  ]
+}
